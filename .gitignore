@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Anaconda / Conda
+conda-meta/
+*.conda
+*.env
+
+# IDE / Editor Files
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Spyder
+.spyproject/
+
+# JupyterLab
+.jupyter/
+
+# OS Generated Files
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary / Cache Files
+*.tmp
+*.bak
+*.swp
+
+# R (remove if not needed)
+.Rhistory
+.RData
+.Rproj.user/
+
